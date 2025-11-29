@@ -1,0 +1,18 @@
+# Bỏ qua thư mục ảo
+venv/
+env/
+.env
+
+# Bỏ qua file rác của Mac
+.DS_Store
+
+# Bỏ qua dữ liệu ảnh (Vì dataset nặng, người khác clone về tự chạy get_data.py để tải lại)
+dataset/
+
+# Bỏ qua các file cache của Python
+__pycache__/
+*.pyc
+
+# Bỏ qua file model nếu nó quá nặng (>100MB)
+# (MobileNetV2 thường nhẹ nên bạn có thể giữ lại, không cần bỏ dòng này)
+# *.h5

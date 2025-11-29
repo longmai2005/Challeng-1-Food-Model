@@ -1,0 +1,20 @@
+{
+    "banh_mi": {
+        "name": "Bánh Mì Việt Nam",
+        "ingredients": ["Vỏ bánh mì giòn", "Pate gan", "Thịt nguội/Chả lụa", "Dưa leo, Đồ chua", "Ngò rí, Ớt"],
+        "calories": "450 - 500 kcal",
+        "tip": "Món ăn đường phố nổi tiếng thế giới của Việt Nam."
+    },
+    "bun_cha": {
+        "name": "Bún Chả Hà Nội",
+        "ingredients": ["Bún tươi", "Thịt nướng than hoa", "Nước mắm pha đu đủ", "Rau sống các loại"],
+        "calories": "350 - 450 kcal",
+        "tip": "Ngon hơn khi ăn kèm nem rán (chả giò)."
+    },
+    "pho": {
+        "name": "Phở Bò",
+        "ingredients": ["Bánh phở", "Thịt bò tái/nạm", "Nước dùng xương hầm", "Hành tây, Hành lá", "Thảo mộc (Quế, Hồi)"],
+        "calories": "300 - 400 kcal",
+        "tip": "Món quốc hồn quốc túy, nên ăn nóng."
+    }
+}
